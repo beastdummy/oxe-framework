@@ -1,0 +1,41 @@
+﻿# Logs
+*.log
+
+# Cache
+cache/
+server-cache/
+server-cache-priv/
+
+# Runtime
+crashes/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Node
+node_modules/
+
+# Temp
+*.tmp
+*.bak
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Build
+dist/
+build/
+
+# Local config
+.env
+.env.*
+
+# RedM
+txData/

@@ -1,0 +1,119 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "RSG ON TOP",
+  "logo": {
+    "dark": "/logo/RSG.svg",
+    "light": "/logo/RSG.svg"
+  },
+  "favicon": "/RSG.svg",
+  "colors": {
+    "primary": "#940D0D",
+    "light": "#CA0606",
+    "dark": "#940D0D",
+    "anchors": {
+      "from": "#940D0D",
+      "to": "#CA0606"
+    }
+  },
+  "topbarLinks": [
+    {
+      "name": "Discord",
+      "url": "https://discord.gg/rsg-redm-framework-914413479157448744"
+    },
+    {
+      "name": "RedM Natives",
+      "url": "https://rdr3natives.com/"
+    }
+  ],
+  "topbarCtaButton": {
+    "name": "Github",
+    "url": "https://github.com/Rexshack-RedM"
+  },
+  "tabs": [
+    {
+      "name": "API Reference",
+      "url": "api-reference"
+    },
+    {
+      "name": "API Inventory",
+      "url": "inventory"
+    },
+    {
+      "name": "Lua RedM Practice",
+      "url": "lua-reference"
+    }
+  ],
+  "navigation": [
+    {
+      "group": "Getting Started",
+      "pages": [
+        "homepage",
+        "essentials/installation",
+        "essentials/linuxinstall"
+      ]
+    },
+    {
+      "group": "Information & Guides",
+      "pages": [
+        "quickstart",
+        "development",
+        "MiscGuides"
+      ]
+    },
+    {
+      "group": "RSG Core",
+      "pages": [
+        "essentials/configuration",
+        "essentials/shared",
+        "essentials/sharedexports",
+        "essentials/playerdata",
+        "essentials/statebags",
+        "essentials/money-system",
+        "essentials/reputation",
+        "essentials/callbacks",
+        "essentials/prompts",
+        "essentials/commands"
+      ]
+    },
+    {
+      "group": "RSG References",
+      "pages": [
+        "api-reference/endpoint/clienteventreference",
+        "api-reference/endpoint/clientfunctionreference",
+        "api-reference/endpoint/servereventreference",
+        "api-reference/endpoint/serverfunctionreference",
+        "api-reference/endpoint/playerinformationreference"
+      ]
+    },
+    {
+      "group": "Ox Lib References",
+      "pages": [
+        "api-reference/endpoint/oxlibreference",
+        "api-reference/endpoint/oxtargetreference"
+      ]
+    },
+    {
+      "group": "Inventory System",
+      "pages": [
+        "inventory/overview",
+        "inventory/functions",
+        "inventory/item-decay",
+        "inventory/metaitems",
+        "inventory/weapons"
+      ]
+    },
+    {
+      "group": "Lua Fundamentals",
+      "pages": [
+        "lua-reference/luabegining",
+        "lua-reference/events",
+        "lua-reference/threads",
+        "lua-reference/patterns"
+      ]
+    }
+  ],
+  "footerSocials": {
+    "website": "https://rexshackgaming.tebex.io/category/supporter",
+    "github": "https://github.com/Rexshack-RedM"
+  }
+}
